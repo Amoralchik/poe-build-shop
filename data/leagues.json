@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-05T07:43:47.154Z",
+ "updated": "2026-12-05T17:13:54.326Z",
  "leagues": [
   {
    "name": "Covens",
    "file": "covens.json",
    "ninja": "covens",
-   "updated": "2026-12-05T07:43:07.590Z"
+   "updated": "2026-12-05T17:13:07.500Z"
   },
   {
    "name": "Hardcore Covens",
    "file": "hardcore-covens.json",
    "ninja": "covenshc",
-   "updated": "2026-12-05T07:43:15.854Z"
+   "updated": "2026-12-05T17:13:18.957Z"
   },
   {
    "name": "Standard",
    "file": "standard.json",
    "ninja": "standard",
-   "updated": "2026-12-05T07:43:24.247Z"
+   "updated": "2026-12-05T17:13:29.720Z"
   },
   {
    "name": "Hardcore",
    "file": "hardcore.json",
    "ninja": "hardcore",
-   "updated": "2026-12-05T07:43:34.431Z"
+   "updated": "2026-12-05T17:13:40.766Z"
   }
  ]
 }
